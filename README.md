@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔹 Python | SQL | Machine Learning | Deep Learning<br>🔹 Building AI-driven projects and exploring intelligent systems<br>🔹 Cybersecurity Internship Experience at PrimERA Medical Technologies<br><br>Portfolio: https://dara-shrynika-portfolio.vercel.app<br>LinkedIn: www.linkedin.com/in/dara-shrynika-a41a11370
+🔹 Python | SQL | Machine Learning | Deep Learning<br>🔹 Building AI-driven projects and exploring intelligent systems<br>🔹 Cybersecurity Internship Experience at PrimERA Medical Technologies<br><br>Portfolio: https://dara-shrynika-portfolio.vercel.app<br>LinkedIn: www.linkedin.com/in/dara-shrynika/
 
 
 # 💻 Tech Stack:
